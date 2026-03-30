@@ -1,6 +1,5 @@
 from pydantic import BaseModel
 
-
 class SimulationInput(BaseModel):
     pressure_atm: float = 1.2
     volume_air_cm3: float = 300.0

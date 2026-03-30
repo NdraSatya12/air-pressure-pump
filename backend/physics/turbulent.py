@@ -1,6 +1,6 @@
+# physics/turbulent.py
 import math
-from physics.fluid_db import ATM_PRESSURE
-
+from physics.constants import ATM_PRESSURE
 
 def bernoulli_velocity(Pgas, rho):
     dP = max(Pgas - ATM_PRESSURE, 0)
